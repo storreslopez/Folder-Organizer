@@ -1,0 +1,5 @@
+typer
+watchdog
+pyyaml
+schedule
+rich

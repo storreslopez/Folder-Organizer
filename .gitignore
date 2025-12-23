@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.cover
+.hypothesis/
+
+# Logs
+logs/
+*.log
+
+# User config (keep template, ignore actual config)
+config/config.yaml
+config/rules.yaml
+!config/config.yaml.example
+!config/rules.yaml.example
+
+# Operation history (for undo functionality)
+.history/
+operations.json
+
+# Temporary files
+*.tmp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+test_downloads/
+sandbox/
+.ruff_cache/
+.idea/
